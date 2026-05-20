@@ -12,7 +12,7 @@ let wt = document.getElementById("wt")
 async function GetData() {
     let search = document.getElementById("inpt")
     console.log(search.value)
-    const response = await fetch(`http://api.weatherapi.com/v1/current.json?key=fbf772565d274d0db06101942260905&q=${search.value}&aqi=yes`)
+    const response = await fetch(`https://api.weatherapi.com/v1/current.json?key=fbf772565d274d0db06101942260905&q=${search.value}&aqi=yes`)
 
     const data = await response.json()
     console.log(data)
